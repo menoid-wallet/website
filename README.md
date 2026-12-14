@@ -1,5 +1,5 @@
 # 🌑 Menoid
-The compliance-friendly multichain privacy layer.
+The compliance-friendly multichain privacy layer
 
 > **🔬 A research project by Mahesh Karri.** Menoid is experimental, open-source research, not a commercial
 > product — see the [disclosures](https://menoid.xyz/disclosures).

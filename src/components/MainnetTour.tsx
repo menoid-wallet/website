@@ -16,7 +16,9 @@ import { AccountMock, MaskMock, RegisterMock, SendMock, SwapMock, UnmaskMock, Vi
    Multichain begins. See seams.ts.
    ──────────────────────────────────────────────────────────── */
 
-type Step = { id: string; title: string; text: string; mock: React.ReactNode };
+/* `aside` is a short callout under the step's copy — used where a line needs
+   its counterweight right beside it (the relayer line → viewing keys). */
+type Step = { id: string; title: string; text: string; aside?: { lead: string; text: string }; mock: React.ReactNode };
 
 const STEPS: Step[] = [
   {
@@ -35,6 +37,10 @@ const STEPS: Step[] = [
     id: "send",
     title: "Send privately",
     text: "Pay any registered address — a relayer submits it, so your address never appears on-chain.",
+    aside: {
+      lead: "Private from the public, auditable when required.",
+      text: "Your viewing key lets whoever you choose — an auditor, an exchange — see this activity, but never spend it.",
+    },
     mock: <SendMock />,
   },
   {
@@ -140,6 +146,21 @@ function StepRow({ step, index }: { step: Step; index: number }) {
             {step.title}
           </h3>
           <p className="mt-4 text-[16.5px] leading-relaxed text-[var(--violet-deep)]/72 sm:text-[18px]">{step.text}</p>
+          {step.aside && (
+            <div
+              className="mt-5 flex items-start gap-3 rounded-2xl border px-4 py-3.5"
+              style={{ borderColor: "rgba(141,109,204,0.28)", background: "rgba(255,255,255,0.62)", boxShadow: "0 8px 24px rgba(78,47,142,0.08)" }}
+            >
+              {/* a key: the viewing key */}
+              <svg className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[var(--violet)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden focusable="false">
+                <circle cx="7.5" cy="15.5" r="4.5" />
+                <path d="m10.7 12.3 9.8-9.8M17 6l3 3M14.5 8.5l2.5 2.5" />
+              </svg>
+              <p className="text-[14.5px] leading-relaxed text-[var(--violet-deep)]/75 sm:text-[15.5px]">
+                <strong className="font-semibold text-[var(--violet-deep)]">{step.aside.lead}</strong> {step.aside.text}
+              </p>
+            </div>
+          )}
         </div>
       </Reveal>
       <Reveal className={boxRight ? "md:order-2" : "md:order-1"}>

@@ -42,8 +42,7 @@ const PHASES: Phase[] = [
     tagline: "The Demo",
     bullets: [
       { icon: "🌐", text: "6 testnets — Monad, Sepolia, Base, Solana, Sui & Aptos." },
-      { icon: "🎯", text: "Target: 1,000 crypto user reviews." },
-      { icon: "🎁", text: "Rewards distributed to the 1,000 reviewers after the stable launch." },
+      { icon: "🧪", text: "Seeking testers for feedback (no monetary rewards)." },
     ],
     cohorts: [
       { label: "V0.5 Extension", shipped: true },
@@ -349,6 +348,10 @@ export default function Roadmap() {
             Three chapters chart the journey.{" "}
             <span className="font-semibold text-white">V1 Mainnet is live</span> — V2 stays sealed
             above the clouds until it is revealed.
+          </p>
+          {/* the plan past V1 is research, not a promise */}
+          <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 font-mono text-[10.5px] font-semibold uppercase tracking-[0.22em] text-white/85">
+            Research roadmap · subject to change
           </p>
         </Reveal>
 

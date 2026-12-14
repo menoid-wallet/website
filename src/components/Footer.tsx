@@ -80,7 +80,7 @@ export default function Footer() {
                 <a href="https://github.com/menoid-wallet/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={socialClass}>
                   {ghIcon}
                 </a>
-                <a href="https://x.com/MenoidWallet" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X" className={socialClass}>
+                <a href="https://x.com/menoid_project" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X" className={socialClass}>
                   {xIcon}
                 </a>
                 <a href="https://discord.gg/JbPMSttDUY" target="_blank" rel="noopener noreferrer" aria-label="Discord" className={socialClass}>
@@ -128,9 +128,10 @@ export default function Footer() {
             © {new Date().getFullYear()} Menoid · Compliance-friendly multichain privacy layer
           </p>
           <div className="flex gap-6 text-[12px] text-white/70">
-            <a href="#" onClick={soon} className="transition-colors hover:text-white">Privacy</a>
-            <a href="#" onClick={soon} className="transition-colors hover:text-white">Terms</a>
-            <a href="#" onClick={soon} className="transition-colors hover:text-white">Disclosures</a>
+            {/* one page, three sections: src/app/disclosures */}
+            <a href="/disclosures#privacy" className="transition-colors hover:text-white">Privacy</a>
+            <a href="/disclosures#terms" className="transition-colors hover:text-white">Terms</a>
+            <a href="/disclosures" className="transition-colors hover:text-white">Disclosures</a>
           </div>
         </div>
       </div>

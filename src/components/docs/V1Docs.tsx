@@ -148,7 +148,8 @@ function WhatIsV1() {
           </>,
           <>
             <strong>The relayer</strong> submits sends, swaps and unmasks from its own address and pays their gas, so your address never appears on them. It is paid with a
-            private fee note, in the token you spend.
+            private fee note, in the token you spend. Private from the public, auditable when required: your viewing key still shows this activity to whoever you choose
+            to share it with — read-only, never able to spend.
           </>,
           <>
             <strong>NoidPool</strong> is one contract per chain. It holds every token in one pool, keeps the Merkle tree of notes, verifies the proofs and refuses any note that
